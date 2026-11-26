@@ -1,0 +1,16 @@
+{
+  "name": "agnes-kit",
+  "version": "0.1.0",
+  "description": "从 agnes-video-studio 提炼的零依赖 Node.js 服务组件库:原子 JSON 存储、API Key 轮询池、流控熔断",
+  "type": "module",
+  "scripts": { "test": "node test/json-store.test.mjs && node test/key-pool.test.mjs && node test/rate-governor.test.mjs && node test/media.test.mjs && node test/syntax.test.mjs" },
+  "exports": {
+    "./json-store": "./lib/json-store.js",
+    "./key-pool": "./lib/key-pool.js",
+    "./rate-governor": "./lib/rate-governor.js",
+    "./media-probe": "./lib/media-probe.js",
+    "./media-merge": "./lib/media-merge.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
