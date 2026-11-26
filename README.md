@@ -1,5 +1,9 @@
 # agnes-kit
 
+[![CI](https://github.com/JAKE1266/agnes-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/JAKE1266/agnes-kit/actions/workflows/ci.yml)
+
+> 源码：<https://github.com/JAKE1266/agnes-kit> · 安装：`npm i github:JAKE1266/agnes-kit`（或直接克隆运行）
+
 从 [agnes-video-studio](../agnes-video-studio) 生产环境里淬炼出来的**零依赖 Node.js 服务组件库**。每个组件都在真实项目里跑过,带着踩坑后的加固(损坏文件备份、apad 无限流、429 冷却、死键永久跳过)一起提炼,而不是教科书式的玩具实现。
 
 > 统一约定:Node ≥ 18、**零运行时依赖**、ESM、时间源可注入(测试确定性、瞬时完成)。
